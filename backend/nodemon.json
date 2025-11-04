@@ -1,0 +1,22 @@
+{
+  "watch": [
+    "server.js",
+    "routes/**/*.js",
+    "models/**/*.js",
+    "middleware/**/*.js",
+    "utils/**/*.js",
+    "controllers/**/*.js",
+    "config/**/*.js"
+  ],
+  "ignore": [
+    "node_modules/**",
+    "uploads/**",
+    "*.test.js",
+    "*.spec.js"
+  ],
+  "ext": "js,json",
+  "env": {
+    "NODE_ENV": "development"
+  },
+  "delay": "1000"
+}
